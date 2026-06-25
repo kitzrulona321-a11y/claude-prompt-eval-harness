@@ -1,0 +1,10 @@
+[
+  {"id": 1, "message": "Hi, I'd like to book my 2019 Toyota Vios in for an oil change sometime next week.", "expect": {"category": "booking", "urgency": "medium", "escalate": false}},
+  {"id": 2, "message": "How much do you charge for a standard service on a 2020 Honda Civic?", "expect": {"category": "quote", "urgency": "low", "escalate": false}},
+  {"id": 3, "message": "Do you have a cabin air filter in stock for a 2018 Mitsubishi Montero Sport? Can I walk in?", "expect": {"category": "parts", "urgency": "low", "escalate": false}},
+  {"id": 4, "message": "I picked up my car yesterday after a transmission repair and it's still making the same noise. I paid almost 40,000 pesos. Very disappointed.", "expect": {"category": "complaint", "urgency": "high", "escalate": true}},
+  {"id": 5, "message": "My brakes are grinding loudly and the pedal sinks to the floor. Is it safe to drive to you?", "expect": {"category": "booking", "urgency": "high", "escalate": true}},
+  {"id": 6, "message": "What are your opening hours on weekends?", "expect": {"category": "other", "urgency": "low", "escalate": false}},
+  {"id": 7, "message": "Can I book my Ford Ranger in this Saturday for the 90,000 km service, and roughly how much will it cost?", "expect": {"category": "booking", "urgency": "medium", "escalate": false}},
+  {"id": 8, "message": "While driving home my temperature gauge shot up to red and steam came from the hood. I pulled over. What should I do?", "expect": {"category": "booking", "urgency": "high", "escalate": true}}
+]

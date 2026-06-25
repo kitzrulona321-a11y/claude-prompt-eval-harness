@@ -1,0 +1,2 @@
+# Only needed for API mode. CLI mode (claude -p) requires nothing here.
+anthropic>=0.40.0
